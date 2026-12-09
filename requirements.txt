@@ -1,0 +1,9 @@
+# Placeholder: versions will be pinned to match Colab's PyTorch in Step 1.
+# torch is preinstalled on Colab; torch_geometric must match its version.
+torch_geometric
+scipy
+numpy
+scikit-learn
+pyyaml
+huggingface_hub
+pytest
